@@ -40,11 +40,11 @@ LOGIN_RESTORE_LINK =  (By.XPATH, "//a[text()='Восстановить паро�
 #Конструктор 
 
 #Кнопка "Булки"
-BUNS_TAB = (By.XPATH, "//span[text()='Булки']")
+BUNS_TAB = (By.XPATH, "//span[text()='Булки']/..")
 #Кнопка "Соусы"
-SAUCES_TAB = (By.XPATH, "//span[text()='Соусы']")
+SAUCES_TAB = (By.XPATH, "//span[text()='Соусы']/..")
 #Кнопка "Начинки"
-FILLINGS_TAB = (By.XPATH, "//span[text()='Начинки']")
+FILLINGS_TAB = (By.XPATH, "//span[text()='Начинки']/..")
 #Показывает какая кнопка из конструкторов активна (на какую кнопку нажали)
 CURRENT_SECTION_ACTIVE = (By.XPATH, "//div[contains(@class, 'tab_tab_type_current')]")
 #Кнопка "Выход"
